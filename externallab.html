@@ -1,0 +1,64 @@
+<html>
+<head>
+<title><b>HOTEL BOOKING FORM</b></title>
+</head>
+<style>
+body {
+    background-color: yellow;
+}
+
+h1 {
+    text-align: center;
+    color: black;
+}
+
+form {
+    background-color: white;
+    width: 400px;
+    margin: auto;
+    padding: 15px;
+    border: 1px solid white;
+}
+
+input, select, textarea {
+    width: 90%;
+    padding: 5px;
+    margin-top: 5px;
+}
+
+</style>
+
+<body>
+<h1 align="center">HOTEL BOOKING FORM</h1>
+<form action="#" align="center">
+<label for="fullname">Full Name:</label>
+<input type="text" id="fullname" name="fullname" required>
+<br><br>
+<label for="email">Email:</label>
+<input type="email" id="email" name="email" required>
+<br><br>
+<label for="telephone no.">Telephone no.:</label>
+<input type="tel" id="telephone no." name="telephone no." required>
+<br><br>
+<label for="date">Date:</label>
+<input type="date" id="date" name="date">
+<br><br>
+<label for="room">Room Type:</label>
+<select id="room" name="room">
+<option value="single">Single Room</option>
+<option value="double">Double Room</option>
+</select>
+<br><br>
+<label for="guests">Number of Guests:</label>
+<input type="number" id="guests" name="guests" min="1" max="10">
+<br><br>
+<label for="requests">Special Requests:</label><br>
+<textarea id="requests" name="requests" rows="4" cols="40"></textarea>
+<br><br>
+<input type="submit" value="Book Now">
+<input type="reset" value="Reset Form">
+</form>
+</body>
+</html>
+
+
